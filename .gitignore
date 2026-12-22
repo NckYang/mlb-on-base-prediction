@@ -1,0 +1,8 @@
+*.parquet
+.venv/
+__pycache__/
+.env
+training/*
+!training/mlb.py
+*.log
+.DS_Store
